@@ -1,0 +1,19 @@
+{
+  "name": "connections-design-system",
+  "version": "1.0.0",
+  "description": "Shared design tokens for Connections platform (web + mobile). No React components.",
+  "private": true,
+  "main": "index.ts",
+  "types": "index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./native": "./native-theme.ts"
+  },
+  "files": ["*.ts"],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "~5.3.0"
+  }
+}
